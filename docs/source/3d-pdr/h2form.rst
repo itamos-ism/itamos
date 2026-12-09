@@ -92,8 +92,11 @@ Notes
 -----
 
 - With ``MRNDUST = 1`` (see :doc:`makefile` and :doc:`rates`) the two cross sections above are multiplied by the
-  ratio of the MRN-integrated cross section per H nucleus (:math:`1.18\times10^{-21}` cm\ :sup:`2`) to the total cross section of the table
-  (:math:`6.273\times10^{-22}` cm\ :sup:`2`), i.e. by 1.89, preserving their ratio.
+  ratio of the MRN-integrated cross section per H nucleus (:math:`1.18\times10^{-21}` cm\ :sup:`2`) to their sum
+  (:math:`8.473\times10^{-22}+7.908\times10^{-22}=1.638\times10^{-21}` cm\ :sup:`2`), i.e. by 0.72, preserving their ratio.
+  The rate adds the silicate and graphite terms, so their sum is the total grain area, which then equals the MRN value.
+  (Versions before December 2026 divided by :math:`6.273\times10^{-22}` cm\ :sup:`2` instead, which made the
+  effective area 2.61 times the MRN value.)
 
 - The function includes commented-out alternative formulations from:
 

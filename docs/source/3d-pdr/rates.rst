@@ -411,9 +411,13 @@ midpoint sum on a logarithmic grid in :math:`a` (when a non-linear function of
       \frac{\int a^{-1.5}\,da}{\int a^{-0.5}\,da} = 1.18\times10^{-21}\ {\rm cm^2\ per\ H\ nucleus}
 
    (evaluated for :math:`Z=Z_\odot`; the metallicity is applied separately, as in the default code)
-   and :math:`\sigma_{\rm CT02} = 6.273\times10^{-22}` cm\ :sup:`2` is the
-   total cross section of the default code. This increases the H\ :sub:`2` formation rate by
-   a factor of 1.89 (the silicate:graphite ratio, sticking and efficiencies are unchanged).
+   and :math:`\sigma_{\rm CT02} = 8.473\times10^{-22} + 7.908\times10^{-22} = 1.638\times10^{-21}` cm\ :sup:`2`
+   is the sum of the silicate and graphite cross sections, i.e. the total grain area that enters the
+   (summed) rate of the default code. The total area for H\ :sub:`2` formation then equals
+   :math:`\sigma_{\rm MRN}`, and the rate is 0.72 times that of the default code (the silicate:graphite
+   ratio, sticking and efficiencies are unchanged). Versions before December 2026 used
+   :math:`\sigma_{\rm CT02} = 6.273\times10^{-22}` cm\ :sup:`2`, which made the area 2.61 times
+   :math:`\sigma_{\rm MRN}`.
    This applies also to ``GRAINRECOMB = 0`` and ``1``.
 
 3. **Gas-grain collisional heating.** The product :math:`n_{\rm gr}\,\pi a^2` of the
